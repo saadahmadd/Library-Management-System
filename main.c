@@ -2,7 +2,6 @@
 
 int main() {
     int option;
-    int fine;
 
     printf("[1] Issue Book\n[2] Return Book\n[3] View Books\n");
     printf("Please select an option (1-3): ");
@@ -10,6 +9,15 @@ int main() {
 
     switch (option) {
         case 1: // issue a book to a student
+            int studentID;
+            int choice;
+
+            printf("\n[1] Physics 1\n[2] Physics 2\n[3] Math 1\n[4] Math 2\n[5] Computer Science\n[6] English\nPlease select a book: ");
+            scanf("%d", &choice);
+
+            printf("\nEnter Student ID: ");
+            scanf("%d", &studentID);
+
             
         break;
 
