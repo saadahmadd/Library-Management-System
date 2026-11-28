@@ -8,12 +8,8 @@ int main() {
 
     do {
     printf("\n[1] Issue Book\n[2] Return Book\n[3] View Books\n[4] Exit\n");
-    printf("Please select an option (1-3): ");
+    printf("Please select an option (1-4): ");
     scanf("%d", &option);
-
-    if (option == 1) {
-        break;
-    }
 
     switch (option) {
         case 1: // issue a book to a student
@@ -21,7 +17,7 @@ int main() {
             scanf("%d", &choice);
 
             if (choice > 4 || choice < 1) {
-                printf("Invalid input");
+                printf("Invalid input\n");
                 break;
             }
 
@@ -47,7 +43,7 @@ int main() {
             scanf("%d", &choice);
 
             if (choice > 4 || choice < 1) {
-                printf("Invalid input");
+                printf("Invalid input\n");
                 break;
             }
 
@@ -60,10 +56,10 @@ int main() {
             if (daysRented <= 14) {
                 printf("Returned book from student no. %d within time, no fine needed.\n", studentID);
             } 
-            else if (daysRented > 14 && daysRented <= 30) {
+            else if (daysRented <= 30) {
                 printf("Returned book from student no. %d within 1 month, Rs. 500 fine.\n", studentID);
             } 
-            else if (daysRented > 30 && daysRented <= 60) {
+            else if (daysRented <= 60) {
                 printf("Returned book from student no. %d within 2 months, Rs. 1000 fine.\n", studentID);
             }
             else {
@@ -80,7 +76,7 @@ int main() {
         break;
     
     default:
-        printf("Input error: Please enter an integer (1-3)\n");
+        printf("Input error: Please enter an integer (1-4)\n");
     }
 } while (option != 4);
 
