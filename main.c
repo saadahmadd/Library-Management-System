@@ -12,13 +12,27 @@ int main() {
             int studentID;
             int choice;
 
-            printf("\n[1] Physics 1\n[2] Physics 2\n[3] Math 1\n[4] Math 2\n[5] Computer Science\n[6] English\nPlease select a book: ");
+            printf("\n[1] Physics\n[2] Chemistry\n[3] English\n[4] Math\nPlease select a book: ");
             scanf("%d", &choice);
 
             printf("\nEnter Student ID: ");
             scanf("%d", &studentID);
 
-            
+            if (choice == 1) {
+                printf("Rented Physics to student no. %d for 14 days.\n", studentID);
+            } 
+            else if (choice == 2) {
+                printf("Rented Chemistry to student no. %d for 14 days.\n", studentID);
+            }
+            else if (choice == 3) {
+                printf("Rented English to student no. %d for 14 days.\n", studentID);
+            }
+            else if (choice == 4) {
+                printf("Rented Math to student no. %d for 14 days.\n", studentID);
+            }
+            else {
+                printf("Invalid input, Please input a number from 1 to 4.");
+            }
         break;
 
         case 2: // return a book from a student
@@ -26,7 +40,7 @@ int main() {
         break;
 
         case 3: // view currently available books
-            printf("\nAvailable Books:\n[1] Physics 1\n[2] Physics 2\n[3] Math 1\n[4] Math 2\n[5] Computer Science\n[6] English\n");
+            printf("\nAvailable Books:\n[1] Physics\n[2] Chemistry\n[3] English\n[4] Math\n");
         break;
     
     default:
